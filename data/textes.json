@@ -1,5 +1,5 @@
 {
-  "version": 4,
+  "version": 5,
   "textes": [
     {
       "id": "isolation-non-isolee",
@@ -302,6 +302,24 @@
       "elements": [],
       "gras": false,
       "texte": "La mise en œuvre (poignées, verrouillage, vitrage, …) des châssis doit être conforme aux rapport d'essai de référence.\nDans le cas contraire, toutes modifications de la mise en œuvre devront faire l'objet d'une validation par le bureau de contrôle.\nToutes modifications : type d'ouverture (intérieur/extérieur), sens (gauche/droite), épaisseur de vitrage, peuvent entraîner des changements de conception.\nVeuillez préciser ces changements avant la mise en commande."
+    },
+    {
+      "id": "texte-1796110603859",
+      "titre": "MUR RIDEAU VARIO",
+      "emplacement": "configurations",
+      "gammes": [
+        "vario"
+      ],
+      "gammesExclues": [],
+      "conditions": {
+        "FB": [],
+        "RC": [],
+        "E": [],
+        "EI": []
+      },
+      "elements": [],
+      "gras": false,
+      "texte": "Façade autoporteuse Thermfix Vario.\nPose sur structure primaire > hors lot.\nRaccords muraux + tôlerie de finition hors lot.\nLe calcul du dimensionnement de la structure porteuse est à la charge du fabricant."
     }
   ]
 }
