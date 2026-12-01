@@ -1,5 +1,5 @@
 {
-  "version": 5,
+  "version": 6,
   "textes": [
     {
       "id": "isolation-non-isolee",
@@ -311,12 +311,7 @@
         "vario"
       ],
       "gammesExclues": [],
-      "conditions": {
-        "FB": [],
-        "RC": [],
-        "E": [],
-        "EI": []
-      },
+      "conditions": {},
       "elements": [],
       "gras": false,
       "texte": "Façade autoporteuse Thermfix Vario.\nPose sur structure primaire > hors lot.\nRaccords muraux + tôlerie de finition hors lot.\nLe calcul du dimensionnement de la structure porteuse est à la charge du fabricant."
