@@ -1,5 +1,5 @@
 {
-  "version": 20,
+  "version": 21,
   "gammes": [
     {
       "id": "presto",
@@ -266,7 +266,7 @@
       "valeurs": [
         "Caché",
         "Royal",
-        "Visible",
+        "Apparente NX",
         "Tradition crémone applique hauteur max 2400mm",
         "Designo",
         "Surposée",
