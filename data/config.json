@@ -1,5 +1,5 @@
 {
-  "version": 21,
+  "version": 22,
   "gammes": [
     {
       "id": "presto",
@@ -197,8 +197,8 @@
     "ouverture": {
       "libelle": "Ouverture",
       "valeurs": [
-        "Intérieur",
-        "Extérieur",
+        "Intérieure",
+        "Extérieure",
         "Va et viens"
       ]
     },
@@ -286,7 +286,9 @@
       "valeurs": [
         "1",
         "2",
-        "3"
+        "3",
+        "4",
+        "5"
       ]
     },
     "serrurePene": {
@@ -366,7 +368,8 @@
         "Sélecteur de fermeture",
         "Manchonnage",
         "Ventouses",
-        "Bandeau ventouses"
+        "Bandeau ventouses",
+        "Toute quincaillerie"
       ]
     }
   },

@@ -19,7 +19,7 @@
     [6, 'remp.ensemble', "Un seul remplissage pour l'ensemble du châssis", '', ['remp.ensemble']],
     [6, 'remp.vitrage', 'Vitrage', 'Vitrage', ['remp.*.vitrage.on']],
     [6, 'remp.panneau', 'Panneau', 'Panneau', ['remp.*.panneau.on']],
-    [6, 'remp.aConfirmer', 'à confirmer', 'par défaut à confirmer avec le verrier', ['remp.aConfirmer']],
+    [6, 'remp.aConfirmer', 'à confirmer', 'par défaut à confirmer', ['remp.aConfirmer']],
     [6, 'remp.selonPV', 'à valider selon le PV', 'composition à valider suivant le PV', ['remp.selonPV']],
     [8, 'vp.serrure', 'Serrure', 'Serrure', ['vp.serrure.on']],
     [8, 'vp.fermePorte', 'Ferme-porte', 'Ferme-porte', ['vp.fermePorte.on']],

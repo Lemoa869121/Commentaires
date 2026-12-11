@@ -1,5 +1,5 @@
 {
-  "version": 6,
+  "version": 7,
   "textes": [
     {
       "id": "isolation-non-isolee",
@@ -42,7 +42,7 @@
       },
       "elements": [],
       "gras": false,
-      "texte": "- Selon PV AGC, Pilkington, Vetrotech, Pyroguard, Polflam\n- Composition du vitrage à valider avec le verrier, selon le PV feu retenu"
+      "texte": "- Selon PV AGC, Pilkington, Vetrotech, Pyroguard, Polflam [sans PV]\n- Composition du vitrage à valider avec le verrier, selon le PV feu retenu"
     },
     {
       "id": "rc4-unico-porte",
@@ -314,7 +314,7 @@
       "conditions": {},
       "elements": [],
       "gras": false,
-      "texte": "Façade autoporteuse Thermfix Vario.\nPose sur structure primaire > hors lot.\nRaccords muraux + tôlerie de finition hors lot.\nLe calcul du dimensionnement de la structure porteuse est à la charge du fabricant."
+      "texte": "Façade autoporteuse Thermfix Vario.\nPose sur structure primaire > hors lot.\nRaccords muraux + tôlerie de finition hors lot.\nLe calcul du dimensionnement de la structure porteuse est à la charge du fabricant.\nPrédimensionnement statique réalisé par notre logiciel selon des valeurs moyennes de condition de pose.\nCependant le calcul d'inertie permettant de déterminer la section adéquate des montants et traverses est à la charge du fabricant."
     }
   ]
 }

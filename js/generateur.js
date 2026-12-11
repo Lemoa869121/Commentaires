@@ -5,7 +5,7 @@
   'use strict';
   const R = window.Regles;
 
-  const PUCES = ['-', 'o', '•', '▪'];
+  const PUCES = ['-', '-', '-', '-']; // tirets à tous les niveaux (les autres puces sont mal reprises dans les offres)
 
   // ---------- état vide ----------
   function remplissageVide() {
@@ -128,10 +128,17 @@
     return [o.int ? T('cote.int') : '', o.ext ? T('cote.ext') : ''].filter(Boolean).join(' + ');
   }
 
+  const MARQUE_SANS_PV = /\s*\[sans PV\]\s*$/i;
+
   // Convertit un texte de bibliothèque (« - » / indentation de 2 espaces) en lignes.
-  function lignesBibliotheque(texte, nivBase, gras) {
+  // Une ligne terminée par « [sans PV] » n'est écrite que si aucun N° PV n'est saisi (pvSaisi).
+  function lignesBibliotheque(texte, nivBase, gras, pvSaisi) {
     const out = [];
     String(texte || '').split(/\r?\n/).forEach(l => {
+      if (MARQUE_SANS_PV.test(l)) {
+        if (pvSaisi) return;
+        l = l.replace(MARQUE_SANS_PV, '');
+      }
       if (!l.trim()) return;
       const m = l.match(/^(\s*)[-•o]\s+(.*)$/);
       if (m) out.push(li(m[2].trim(), nivBase + Math.floor(m[1].replace(/\t/g, '  ').length / 2), gras));
@@ -248,9 +255,10 @@
       const plusieursParties = groupes.length > 1 || (groupes.length === 1 && separees.length > 0);
       groupes.forEach(({ partie, textes: trouves }) => {
         if (plusieursParties) items.push(p(partie.libelle + (partie.detail ? ' – ' + partie.detail : '') + ' :', true));
+        const pvSaisi = partie.cle === 'principal' ? !vide(s.numPV) : !!partie.pv;
         trouves.forEach(t => {
           if (trouves.length > 1) items.push(p(t.titre + ' :', true));
-          items.push(...lignesBibliotheque(t.texte, 0, t.gras));
+          items.push(...lignesBibliotheque(t.texte, 0, t.gras, pvSaisi));
         });
       });
       section('Conditions :', items);
@@ -313,7 +321,7 @@
         [['vitrage', T('remp.vitrage')], ['panneau', T('remp.panneau') + (feuIci ? ' feu' : '')]].forEach(([cle, nom]) => {
           if (!r[cle].on) return;
           let l = nom + (vide(r[cle].ep) ? '' : ' ' + net(r[cle].ep) + ' mm') + ' ' + LIEU[k];
-          if (s.remp.aConfirmer && T('remp.aConfirmer')) l += ' — ' + (cle === 'vitrage' ? T('remp.aConfirmer') : T('remp.aConfirmer').replace(/ avec le verrier$/, ''));
+          if (s.remp.aConfirmer && T('remp.aConfirmer')) l += ' — ' + T('remp.aConfirmer').replace(/ avec le verrier$/, '');
           if (s.remp.selonPV && T('remp.selonPV')) l += ' — ' + T('remp.selonPV');
           items.push(li(l));
         });
