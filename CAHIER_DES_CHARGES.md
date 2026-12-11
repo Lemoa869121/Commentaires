@@ -51,14 +51,14 @@ Fenêtre, Soufflet, Projection, Porte, Mur rideau, Verrière, Coulissant, Replia
 - Seuil (Automatique, Suisse, Joint balais).
 - Plus de champ « Isolation » : la phrase s'écrit automatiquement en tête de « Configurations » — Presto et Norm → « Série non isolée » ; Unico → « Série isolée - avec rupture de pont thermique » ; autres gammes → rien.
 - Pose (Applique, Tunnel, Dans un mur rideau, Feuillure).
-- Ouverture (Intérieur/Extérieur) et Sens (Din droite/Din gauche) : ⚖ visibles dès qu'un type ouvrant est coché (« sauf si fixe »).
+- Ouverture (Intérieure/Extérieure/Va et viens) et Sens (Din droite/Din gauche) : ⚖ visibles dès qu'un type ouvrant est coché (« sauf si fixe »).
 - Parclose (Aluminium, Acier, Plats acier) · Joint (EPDM, Silicone).
 - Raccord de traverse (Thermfix Vario uniquement) : Soudé, Pions x2 (936205), Pions x3 (936230/31/32/33), Pions x4 (936210), Manchonnage, Manchonnage et tube à souder.
 
 ### Bloc 6 — Remplissage
 - Une sous-section par élément présent : Porte, Fixe (type ou environnement), Imposte, Mur rideau ; ou une seule pour **l'ensemble du châssis**.
 - Chaque sous-section : Vitrage et/ou Panneau, chacun avec son épaisseur (mm). Avec une condition E/EI, le panneau s'écrit « Panneau feu ».
-- Cases globales « à confirmer » (→ « par défaut à confirmer avec le verrier ») et « à valider selon le PV » (→ « composition à valider suivant le PV »).
+- Cases globales « à confirmer » (→ « par défaut à confirmer », vitrage comme panneau) et « à valider selon le PV » (→ « composition à valider suivant le PV »).
 
 ### Bloc 7 — Ferrage (inclus dans l'offre)
 - Paumelles : type (Soudées, Vissées, Caches, 2D, 3D ; FMF 150 / FMF 100 seulement si Repliable) + quantité par vantail.
@@ -70,7 +70,7 @@ Fenêtre, Soufflet, Projection, Porte, Mur rideau, Verrière, Coulissant, Replia
 
 ### Bloc 8 — Quincaillerie vantail principal
 Visible si Porte, Fenêtre ou Soufflet ; masqué si seul Fixe, si EI120 actif, si Thermfix Vario. Chaque élément se coche pour être inclus.
-- Serrure : 1/2/3 points, pêne (Demi-tour, Rouleau), fonctionnement (Mécanique, Motorisée, À béquille contrôlée), antipanique (B, D, E).
+- Serrure : 1/2/3/4/5 points, pêne (Demi-tour, Rouleau), fonctionnement (Mécanique, Motorisée, À béquille contrôlée), antipanique (B, D, E).
 - Ferme-porte : Applique / Encastré + modèle (ITS, TS, DC) + zone de texte « Précision » qui complète le choix.
 - Manœuvre (cumulable) : Béquille (Intérieur/Extérieur, Inox/Alu) · Bâton de maréchal (→ « Hors gamme Forster » automatiquement) · Push-barre (Inclus dans l'offre / Hors gamme Forster).
 - Hauteur de béquille : valeur en mm + référence (à partir du sol, GH, bas du dormant, bas de l'ouvrant). Avec béquille **et seulement si Fenêtre est coché** : mentions en gras « Attention, béquille au milieu de l'ouvrant par défaut » (si aucune hauteur) et « Hauteur de la béquille à valider avant chaque commande. »
@@ -81,7 +81,7 @@ Mêmes conditions que le bloc 8 **et** nombre de vantaux = 2.
 - Rosaces · Crémone Encastrée (à bascule haut/bas, automatique, antipanique) ou En applique (→ « Hors gamme Forster ») · Verrouillage fin Haut/Bas · Gâche électrique · Ferme-porte (+ modèle + zone « Précision »).
 
 ### Bloc 10 — À la charge du métallier
-Cases : Bâton de maréchal, Cylindre, Crémone pompier, Cintrage, Pivot de sol, Push-barre, Ferme-porte, Serrure antipanique, Ventus pour soufflet, Sélecteur de fermeture, Manchonnage.
+Cases : Toute quincaillerie, Bâton de maréchal, Cylindre, Crémone pompier, Cintrage, Pivot de sol, Push-barre, Ferme-porte, Serrure antipanique, Ventus pour soufflet, Sélecteur de fermeture, Manchonnage.
 
 ### Bloc 11 — Avis de chantier
 Case « Ajouter un avis de chantier » → Dimensions (hauteur, largeur), Cintrage, Serrure, texte libre. Chaque ligne du texte libre devient une puce. Toujours en tout dernier.
@@ -105,7 +105,7 @@ Case « Ajouter un avis de chantier » → Dimensions (hauteur, largeur), Cintra
 **Avis de chantier :**
 ```
 
-- Puces : niveau 1 « - », niveau 2 « o », niveau 3 « • ».
+- Puces : « - » à tous les niveaux (seul le retrait marque le niveau), car les autres puces sont mal reprises dans les offres.
 - Jamais de valeur vide ni de titre sans contenu : une section sans ligne disparaît entièrement.
 - Copie : format enrichi (Word/Outlook, Arial 14, gras) + texte brut.
 
@@ -115,7 +115,7 @@ Repris mot pour mot du document Word, modifiables depuis le panneau de contrôle
 
 | Texte | Déclencheur | Emplacement |
 |---|---|---|
-| Fuego light feu | Fuego light + E ou EI | Conditions |
+| Fuego light feu (la ligne « Selon PV AGC… » disparaît dès qu'un N° PV est saisi) | Fuego light + E ou EI | Conditions |
 | RC4 Unico Porte | Unico + RC4 + Porte | Conditions |
 | RC4 Unico Fixe | Unico + RC4 + Fixe | Conditions |
 | Thermfix Vario RC4 | Thermfix Vario + RC4 | Conditions |
@@ -141,6 +141,8 @@ Repris mot pour mot du document Word, modifiables depuis le panneau de contrôle
 - Enregistrer = commit dans `data/config.json` / `data/textes.json`. Visible **immédiatement** dans le navigateur de l'administrateur, et pour tous dès que GitHub Pages a republié (≈ 1 min).
 
 ## 7. Règles générales
+
+- Dans un texte automatique, une ligne terminée par `[sans PV]` n'est écrite que si aucun N° PV n'est saisi pour la partie concernée (le repère n'apparaît pas dans le commentaire). À conserver si on modifie le texte depuis le Panneau de contrôle.
 
 - Masquer un champ ne l'efface jamais ; il est seulement ignoré dans le texte tant qu'il est masqué.
 - Les listes commencent sur « — choisir — » ; rien n'est écrit tant qu'on n'a pas choisi.
