@@ -1,5 +1,5 @@
 {
-  "version": 22,
+  "version": 23,
   "gammes": [
     {
       "id": "presto",
@@ -165,7 +165,8 @@
       "valeurs": [
         "Gauche",
         "Droite",
-        "Bord à bord"
+        "Bord à bord",
+        "Gauche + droite"
       ]
     },
     "structure": {
