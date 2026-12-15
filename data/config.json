@@ -1,5 +1,5 @@
 {
-  "version": 24,
+  "version": 25,
   "gammes": [
     {
       "id": "presto",
@@ -215,6 +215,7 @@
       "valeurs": [
         "Aluminium",
         "Acier",
+        "Inox",
         "Plats acier (à la charge du métallier)",
         "Tube acier (à la charge du métallier)"
       ]
