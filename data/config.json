@@ -1,5 +1,5 @@
 {
-  "version": 25,
+  "version": 26,
   "gammes": [
     {
       "id": "presto",
@@ -394,6 +394,17 @@
       "section": "propre",
       "valeurs": [
         "Gâche électrique"
+      ],
+      "format": "puces"
+    },
+    {
+      "id": "cases-kit-pivot",
+      "libelle": "KIT PIVOT",
+      "bloc": 7,
+      "section": "inclus",
+      "valeurs": [
+        "KIT PIVOT UNICO - 987995 + 987996",
+        "KIT PIVOT PRESOT - KIT 156"
       ],
       "format": "puces"
     }
