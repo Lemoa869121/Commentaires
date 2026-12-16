@@ -116,6 +116,7 @@ Repris mot pour mot du document Word, modifiables depuis le panneau de contrôle
 | Texte | Déclencheur | Emplacement |
 |---|---|---|
 | Fuego light feu (la ligne « Selon PV AGC… » disparaît dès qu'un N° PV est saisi) | Fuego light + E ou EI | Conditions |
+| Fuego light EI30 + FB4 (rapport Beschussamt Ulm S 19 0223 01 / B) | Fuego light + EI30 **et** FB4 | Conditions |
 | RC4 Unico Porte | Unico + RC4 + Porte | Conditions |
 | RC4 Unico Fixe | Unico + RC4 + Fixe | Conditions |
 | Thermfix Vario RC4 | Thermfix Vario + RC4 | Conditions |
@@ -130,6 +131,8 @@ Repris mot pour mot du document Word, modifiables depuis le panneau de contrôle
 | Carré de 8 non chiffré | Unico + RC + Porte (serrure ISEO) | Configurations |
 | Mise en œuvre châssis feu (EFECTIS), en gras | E ou EI | Fin |
 | Mise en œuvre effraction / pare-balle (bureau de contrôle) | RC ou FB | Fin |
+
+Un texte se déclenche si une de ses conditions est remplie (OU). Avec l'option « Toutes les conditions cochées sont requises » (`toutesConditions` dans `textes.json`), il faut toutes ses conditions (ET).
 
 ## 6. Panneau de contrôle
 

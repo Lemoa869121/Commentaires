@@ -1,5 +1,5 @@
 {
-  "version": 8,
+  "version": 9,
   "textes": [
     {
       "id": "isolation-non-isolee",
@@ -43,6 +43,27 @@
       "elements": [],
       "gras": false,
       "texte": "- Selon PV AGC, Pilkington, Vetrotech, Pyroguard, Polflam [sans PV]\n- Composition du vitrage à valider avec le verrier, selon le PV feu retenu"
+    },
+    {
+      "id": "fuego-ei30-fb4",
+      "titre": "Fuego light — EI30 + FB4",
+      "emplacement": "conditions",
+      "gammes": [
+        "fuego"
+      ],
+      "gammesExclues": [],
+      "conditions": {
+        "EI": [
+          "30"
+        ],
+        "FB": [
+          "4"
+        ]
+      },
+      "toutesConditions": true,
+      "elements": [],
+      "gras": false,
+      "texte": "- Selon rapport d'essai n° S 19 0223 01 / B du Beschussamt Ulm (spécification Forster s'appuyant sur l'EN 1522/1523, sans tir à 90° en bord de vitrage)\n- Dimensions testées : porte 2 vantaux, baie 1572 x 1142 mm\n- Vitrage Vetrotech Contraflam 54 mm\n- Panneau 30 mm : tôle acier 2,5 mm / 2 plaques GKF 12,5 mm / tôle acier 2,5 mm\n- Fourniture hors lot + fabrication par le métallier (se référer aux plans du rapport d'essai) :\n  - Cornières en tôle acier 2,5 mm soudées côté attaque et côté protégé\n  - Tôle acier de renfort 4 mm\n- Quincaillerie de l'essai : paumelles à souder 907663, serrure 907510, béquille 907350, plinthe automatique Planet MF"
     },
     {
       "id": "rc4-unico-porte",

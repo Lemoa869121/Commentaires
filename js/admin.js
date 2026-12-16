@@ -355,7 +355,8 @@
               EMPLACEMENTS.map(([v, l]) => h('option', { value: v, selected: t.emplacement === v ? 'selected' : null }, l))))),
         h('div', { class: 'champ' }, h('span', { class: 'lbl' }, 'Gammes concernées (aucune = toutes)'), cases(t.gammes, gammes)),
         h('div', { class: 'champ' }, h('span', { class: 'lbl' }, 'Sauf pour les gammes'), cases(t.gammesExclues, gammes)),
-        h('div', { class: 'champ' }, h('span', { class: 'lbl' }, 'Conditions (au moins une doit être remplie ; aucun niveau coché = tous les niveaux)'), conds),
+        h('div', { class: 'champ' }, h('span', { class: 'lbl' }, 'Conditions (au moins une doit être remplie, sauf si la case ci-dessous est cochée ; aucun niveau coché = tous les niveaux)'), conds,
+          caseA('Toutes les conditions cochées sont requises (ex. EI30 + FB4)', !!t.toutesConditions, v => { if (v) t.toutesConditions = true; else delete t.toutesConditions; maj(); })),
         h('div', { class: 'champ' }, h('span', { class: 'lbl' }, 'Éléments présents (au moins un ; aucun = toujours)'), cases(t.elements, elementsPossibles())),
         caseA('Tout le texte en gras', t.gras, v => { t.gras = v; }),
         h('div', { class: 'champ' }, h('span', { class: 'lbl' }, 'Texte'),
@@ -371,7 +372,7 @@
     if (t.gammes.length) parts.push(t.gammes.map(nomG).join('/'));
     if (t.gammesExclues.length) parts.push('sauf ' + t.gammesExclues.map(nomG).join('/'));
     const c = Object.entries(t.conditions).map(([id, n]) => n.length ? n.map(x => id + x).join('/') : id);
-    if (c.length) parts.push(c.join(' ou '));
+    if (c.length) parts.push(c.join(t.toutesConditions ? ' et ' : ' ou '));
     if (t.elements.length) parts.push(t.elements.join('/'));
     const emp = (EMPLACEMENTS.find(e => e[0] === t.emplacement) || ['', ''])[1];
     return '— ' + (parts.join(' + ') || 'toujours') + ' → ' + emp;

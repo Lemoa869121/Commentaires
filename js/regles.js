@@ -258,11 +258,13 @@
       const conds = t.conditions || {};
       const ids = Object.keys(conds);
       if (ids.length) {
-        const ok = ids.some(id => {
+        const remplie = id => {
           const nv = R.niveaux(s, id, cfg);
           if (!nv.length) return false;
           return !conds[id].length || conds[id].some(n => nv.includes(n));
-        });
+        };
+        // Par défaut une condition suffit ; « toutesConditions » les exige toutes (ex. EI30 + FB4).
+        const ok = t.toutesConditions ? ids.every(remplie) : ids.some(remplie);
         if (!ok) return false;
       }
       if (t.elements && t.elements.length && !t.elements.some(el => R.elementPresent(s, el, cfg))) return false;
