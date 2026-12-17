@@ -1,5 +1,5 @@
 {
-  "version": 9,
+  "version": 10,
   "textes": [
     {
       "id": "isolation-non-isolee",
@@ -230,8 +230,14 @@
       "id": "renfort-fb4",
       "titre": "Renfort alu — FB4",
       "emplacement": "inclus",
-      "gammes": [],
-      "gammesExclues": [],
+      "gammes": [
+        "unico",
+        "fuego"
+      ],
+      "gammesExclues": [
+        "vario",
+        "light"
+      ],
       "conditions": {
         "FB": [
           "4"
