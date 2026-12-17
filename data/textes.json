@@ -1,5 +1,5 @@
 {
-  "version": 10,
+  "version": 11,
   "textes": [
     {
       "id": "isolation-non-isolee",
@@ -240,7 +240,8 @@
       ],
       "conditions": {
         "FB": [
-          "4"
+          "4",
+          "5"
         ]
       },
       "elements": [],
