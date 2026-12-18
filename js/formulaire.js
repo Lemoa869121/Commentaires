@@ -258,7 +258,7 @@
           el('vp.ventouses', rangee(
             h('button', { type: 'button', class: 'btn petit', 'data-action': 'ventouses' }, 'Écrire…'),
             h('span', { class: 'resume', 'data-resume': 'vp.ventouses.texte' })))),
-        quand('pasQuinc', note('Non applicable : visible avec Porte, Fenêtre ou Soufflet (hors EI 120 et Thermfix Vario).', 'vide'))),
+        quand('pasQuinc', note('Non applicable : visible avec Porte, Fenêtre, Soufflet ou Repliable (hors EI 120 et Thermfix Vario).', 'vide'))),
 
       bloc(9, 'Quincaillerie — vantail secondaire',
         quand('vs',
@@ -337,7 +337,7 @@
     });
     racine.querySelectorAll('[data-resume]').forEach(sp => {
       const t = String(lire(s, sp.dataset.resume) || '').trim();
-      sp.textContent = t ? t.split(/\r?\n/)[0] + (t.includes('\n') ? ' …' : '') : '(aucun texte : « Ventouses » sera écrit)';
+      sp.textContent = t ? t.split(/\r?\n/)[0] + (t.includes('\n') ? ' …' : '') : '(aucun texte : « ' + R.caseTexte(cfg, 'vp.ventouses') + ' » sera écrit)';
     });
   }
 

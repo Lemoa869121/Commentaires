@@ -1,5 +1,5 @@
 {
-  "version": 26,
+  "version": 27,
   "gammes": [
     {
       "id": "presto",
@@ -119,7 +119,8 @@
       "nom": "Porte",
       "sousOptions": [
         "Tôlée",
-        "Vitrée"
+        "Vitrée",
+        "Vitrée avec soubassement tôlé"
       ]
     },
     {
@@ -147,7 +148,8 @@
       "nom": "Pivot désaxé",
       "sousOptions": [
         "Tôlée",
-        "Vitrée"
+        "Vitrée",
+        "Vitrée avec soubassement tôlé"
       ]
     },
     {

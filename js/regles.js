@@ -32,7 +32,7 @@
     [8, 'vp.profil', 'Profil préentaillé', 'Profil préentaillé', ['vp.profil.on']],
     [8, 'vp.profil.serrure', 'Serrure', 'serrure', ['vp.profil.serrure'], 'profil préentaillé'],
     [8, 'vp.profil.fermePorte', 'Ferme-porte', 'ferme-porte', ['vp.profil.fermePorte'], 'profil préentaillé'],
-    [8, 'vp.ventouses', 'Ventouses', 'Ventouses', ['vp.ventouses.on']],
+    [8, 'vp.ventouses', 'Ventouses', 'Ventouses 2x300kg', ['vp.ventouses.on']],
     [8, 'cote.int', 'Intérieur', 'intérieur', ['vp.bequille.int', 'vp.baton.int', 'vp.rosaces.int', 'vs.rosaces.int'], 'béquille, bâton, rosaces'],
     [8, 'cote.ext', 'Extérieur', 'extérieur', ['vp.bequille.ext', 'vp.baton.ext', 'vp.rosaces.ext', 'vs.rosaces.ext'], 'béquille, bâton, rosaces'],
     [8, 'rosace.securite', 'Sécurité', 'sécurité', ['vp.rosaces.securite', 'vs.rosaces.securite'], 'rosaces'],
@@ -159,11 +159,11 @@
       return (R.typeActif(s, 'fenetre', cfg) || R.typeActif(s, 'soufflet', cfg)) && !R.vario(s);
     },
 
-    // Quincaillerie vantail principal : Porte, Fenêtre ou Soufflet ;
+    // Quincaillerie vantail principal : Porte, Fenêtre, Soufflet ou Repliable ;
     // jamais avec EI120 ni Thermfix Vario.
     quincVisible(s, cfg) {
       if (R.ei120(s, cfg) || R.vario(s)) return false;
-      return ['porte', 'fenetre', 'soufflet'].some(id => R.typeActif(s, id, cfg));
+      return ['porte', 'fenetre', 'soufflet', 'repliable'].some(id => R.typeActif(s, id, cfg));
     },
 
     vsVisible(s, cfg) {

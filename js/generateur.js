@@ -464,6 +464,7 @@
       const lignes = String(v.ventouses.texte || '').split(/\r?\n/).map(x => x.trim()).filter(Boolean);
       if (lignes.length) lignes.forEach(x => out.push(li(x.replace(/^[-•o▪*]\s+/, ''))));
       else out.push(li(T('vp.ventouses')));
+      if (s.gamme === 'unico') out.push(li('Prévoir un tube 60x20 pour intégration des contre-plaques des ventouses (hors lot)'));
     }
     return out;
   }
